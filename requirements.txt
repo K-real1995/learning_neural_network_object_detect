@@ -1,0 +1,15 @@
+tensorflow>=2.13,<2.16
+numpy>=1.23
+Pillow>=9.0
+pandas>=1.5
+matplotlib>=3.7
+protobuf>=3.20.3,<4.0
+opencv-python-headless>=4.8
+scipy>=1.10
+tensorflow-io>=0.34
+lvis>=0.5.3
+lxml>=4.9
+contextlib2>=21.6.0
+Cython>=3.0
+# pycocotools (Windows):
+# pip install "git+https://github.com/philferriere/cocoapi.git#subdirectory=PythonAPI" --no-build-isolation
